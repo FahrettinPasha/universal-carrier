@@ -1,0 +1,6 @@
+/target
+/.cargo/
+/olc/
+# film içeriği ve ölçüm kareleri depoya girmez
+/olc_*.jpg
+/rs_*.json
