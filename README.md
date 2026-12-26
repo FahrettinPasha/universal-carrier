@@ -44,5 +44,5 @@ Commands and options are documented in Turkish in [KULLANIM.md](KULLANIM.md). Th
 ## Kısaca Türkçe
 Rust, Vulkan ve assembly ile yazılmış film motoru. Kameranın yolu baştan belli olduğu için yalnız görünen şeyi hesaplar: 78 planlık film 59 dakika yerine 14 dakika 52 saniyede çekilir.
 
-## Credits
-See [THIRD_PARTY.md](THIRD_PARTY.md).
+## License
+[MIT](LICENSE). Third-party notices are in [THIRD_PARTY.md](THIRD_PARTY.md).
